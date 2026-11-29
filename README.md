@@ -4,7 +4,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=pravindugimhan&label=Profile%20views&color=0e75b6&style=flat" alt="pravindugimhan" /> </p>
 
-- 🌱 I’m currently learning **Google AI Studio**
+- 🌱 I’m currently learning **Claude Code**
 
 - 💬 Ask me about **JavaScript, Playwright, TypeScript, AI For Testing**
 
